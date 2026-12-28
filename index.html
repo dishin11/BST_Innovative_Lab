@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BST Innovation Lab</title>
+  <!-- Manrope: the closest match to the Figma typography (free Google Font) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="header-left">
+      <a href="#hero" class="logo-link">
+        <img src="assets/images/bosscoder-logo-colour.png" alt="BossCoder School of Technology logo" class="logo-img">
+      </a>
+      <span class="header-divider"></span>
+      <span class="lab-name">Innovation Lab</span>
+    </div>
+
+    <!-- Hamburger button (shows only on mobile/tablet) -->
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-bar" id="nav-bar">
+      <a href="#clubs" class="nav-link">CLUBS</a>
+      <a href="#projects" class="nav-link">PROJECTS</a>
+      <a href="#join" class="nav-link">JOIN</a>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero-text">
+      <h1 class="hero-title">
+        <span class="thin">WHERE IDEAS</span><br>
+        <span class="bold">BECOME<br>PRODUCTS</span><br>
+        <span class="thin">AT BST</span>
+      </h1>
+      <p class="hero-desc">The BST Innovation Lab is where students build, break and ship.</p>
+      <div class="hero-buttons">
+        <a href="#join" class="btn btn-primary">Join the lab</a>
+        <a href="#projects" class="btn btn-outline">See projects</a>
+      </div>
+      <div class="lab-news">
+        <p class="lab-news-label">LAB NEWS</p>
+        <a href="#projects" class="lab-news-link">What’s new at the lab?</a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <img src="assets/images/cubes-hero.svg" alt="Blue and navy 3D cube artwork" class="hero-cubes">
+    </div>
+  </section>
+
+  <!-- ===================== WHAT HAPPENS ===================== -->
+  <section class="section" id="what-happens">
+    <h2 class="section-title">What happens in the lab.</h2>
+
+    <div class="what-grid">
+      <!-- Large card on the left -->
+      <div class="what-big">
+        <img src="assets/images/cubes-features.svg" loading="lazy" alt="Cube artwork for B/STACK hackathons" class="what-big-art">
+        <div class="what-big-text">
+          <h3>B/STACK hackathons</h3>
+          <p>Ideathon, Protothon, RAG-A-THON and GAME-I-THON. A new challenge every month.</p>
+        </div>
+      </div>
+
+      <!-- Two smaller cards on the right -->
+      <div class="what-side">
+        <div class="what-small">
+          <div>
+            <h3>Robotics lab</h3>
+            <p>Kits, sensors and mentors on the 2nd floor.</p>
+          </div>
+          <img src="assets/images/cubes-robotics-mini.svg" loading="lazy" alt="" class="what-small-icon">
+        </div>
+        <div class="what-blue">
+          <h3>Open source studio</h3>
+          <p>Ship real contributions and build a public portfolio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATISTICS ===================== -->
+  <section class="stats-wrapper">
+    <div class="stats-card">
+      <img src="assets/images/cubes-stats.svg" loading="lazy" alt="" class="stats-art">
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-number" data-target="4">0</span>
+          <p class="stat-label">tech clubs run by students</p>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="4">0</span>
+          <p class="stat-label">hackathon formats every cycle</p>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="1">0</span>
+          <p class="stat-label">campus, S-VYASA</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURED BUILDS ===================== -->
+  <section class="section" id="projects">
+    <h2 class="section-title">Featured builds.</h2>
+    <div class="card-grid">
+      <article class="project-card">
+        <img src="assets/images/cubes-project-1.svg" loading="lazy" alt="Smart attendance bot artwork" class="card-image">
+        <div class="card-body">
+          <h3>Smart attendance bot</h3>
+          <p class="card-club">Robotics club</p>
+          <p class="card-desc">A line-follower that became a classroom check-in robot.</p>
+        </div>
+      </article>
+      <article class="project-card">
+        <img src="assets/images/cubes-project-2.svg" loading="lazy" alt="RAG study assistant artwork" class="card-image">
+        <div class="card-body">
+          <h3>RAG study assistant</h3>
+          <p class="card-club">RAG-A-THON</p>
+          <p class="card-desc">Ask questions over course notes and get cited answers.</p>
+        </div>
+      </article>
+      <article class="project-card">
+        <img src="assets/images/cubes-project-3.svg" loading="lazy" alt="Open-source CLI tool artwork" class="card-image">
+        <div class="card-body">
+          <h3>Open-source CLI tool</h3>
+          <p class="card-club">Open Source club</p>
+          <p class="card-desc">A small developer tool with its first merged pull requests.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== HOW TO JOIN ===================== -->
+  <section class="section" id="join">
+    <h2 class="section-title">How to join.</h2>
+    <div class="card-grid">
+      <div class="step-card">
+        <span class="step-number">1</span>
+        <h3>Pick a club</h3>
+        <p>Choose Hackathon, ICPC, Open Source or Robotics and fill the interest form.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-number">2</span>
+        <h3>Join a session</h3>
+        <p>Meet the club lead, find a team of up to three and choose a first project.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-number">3</span>
+        <h3>Ship and demo</h3>
+        <p>Build in public, get mentor feedback and demo at the next event.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CALL TO ACTION ===================== -->
+  <section class="cta">
+    <div class="cta-text">
+      <h2>Bring your idea to the lab.</h2>
+      <p class="cta-sub">Open to every BST student. Pick a club and start building.</p>
+      <div class="hero-buttons">
+        <a href="#join" class="btn btn-primary">Join the lab</a>
+        <a href="#clubs" class="btn btn-outline-light">Meet the clubs</a>
+      </div>
+    </div>
+    <div class="cta-art">
+      <img src="assets/images/cubes-cta.svg" loading="lazy" alt="" class="cta-image">
+    </div>
+  </section>
+
+  <!-- ===================== CLUBS TABLE ===================== -->
+  <section class="section" id="clubs">
+    <h2 class="section-title">Clubs at a glance.</h2>
+    <div class="table-wrapper">
+      <table class="clubs-table">
+        <thead>
+          <tr>
+            <th>Club</th>
+            <th>What you do</th>
+            <th>What you ship</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Hackathon</td>
+            <td>Build a working prototype with a team and demo it live.</td>
+            <td>Prototypes and demos</td>
+          </tr>
+          <tr>
+            <td>ICPC</td>
+            <td>Train for contests with weekly problem-solving rounds.</td>
+            <td>Contest rankings</td>
+          </tr>
+          <tr>
+            <td>Open Source</td>
+            <td>Read real codebases and send your first pull requests.</td>
+            <td>Merged contributions</td>
+          </tr>
+          <tr>
+            <td>Robotics</td>
+            <td>Wire sensors and motors into machines that move.</td>
+            <td>Working robots</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="section" id="faq">
+    <h2 class="section-title">Common questions.</h2>
+    <div class="faq-list">
+
+      <div class="faq-item open">
+        <button class="faq-question">
+          <span>How do I join the lab?</span>
+          <span class="faq-icon">−</span>
+        </button>
+        <div class="faq-answer">
+          <p>Pick a club, fill the interest form and show up to the next session. New members are welcome every month.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Do I need prior experience?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>No. Beginners are welcome. You will learn as you build.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Can I propose my own project?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. Bring your idea to a session and the lab will help you shape it.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <img src="assets/images/bosscoder-logo-white.png" loading="lazy" alt="BossCoder School of Technology logo" class="footer-logo">
+    <nav class="footer-links">
+      <a href="#clubs">Clubs</a>
+      <a href="#projects">Projects</a>
+      <a href="#join">Join</a>
+      <a href="#faq">Contact</a>
+    </nav>
+    <p>Bosscoder School of Technology, S-VYASA</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
